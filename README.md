@@ -105,16 +105,16 @@ The models were trained on 80% of the data and evaluated on a 20% test set. The 
 
 The ensemble methods (Random Forest, Gradient Boosting, XGBoost) and K-Neighbors Regressor performed exceptionally well, explaining over 98% of the variance. The SVR and baseline Linear Regression performed poorly.
 
-*(Please fill this table with your results from the "Final Model Comparison Results" table in the notebook)*
 
-Model	R² Score	MAE	RMSE
-0	Linear Regression	0.869306	1.925802	2.434541
-1	Decision Tree	0.889757	1.596668	2.235961
-2	Random Forest	0.948439	1.119685	1.529156
-3	Gradient Boosting	0.927516	1.385795	1.813057
-4	XGBoost	0.954986	1.064445	1.428777
-5	SVR	0.936534	1.251447	1.696531
-6	KNN	0.910872	1.496018	2.010464
+| Model | R² Score | MAE | RMSE |
+| :--- | :--- | :--- | :--- |
+| Linear Regression | 0.869306 | 1.925802 | 2.434541 |
+| Decision Tree | 0.889757 | 1.596668 | 2.235961 |
+| Random Forest | 0.948439 | 1.119685 | 1.529156 |
+| Gradient Boosting | 0.927516 | 1.385795 | 1.813057 |
+| **XGBoost** | **0.954986** | **1.064445** | **1.428777** |
+| SVR | 0.936534 | 1.251447 | 1.696531 |
+| KNN | 0.910872 | 1.496018 | 2.010464 |
 
 ### Visualizations
 
